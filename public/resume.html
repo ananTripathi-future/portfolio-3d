@@ -352,6 +352,8 @@ body{
     margin: 0;
     page-break-after: always;
     break-after: page;
+    height: 297mm;
+    width: 210mm;
   }
   @page {
     size: A4;
@@ -360,6 +362,40 @@ body{
   .section, .p2-sec, .proj-card, .exp-entry, .edu-entry, .achieve-item, .soft-card, .soft-grid {
     page-break-inside: avoid;
     break-inside: avoid;
+  }
+
+  /* Compact spacing overrides to fit Page 1 and Page 2 on 2 pages */
+  .header {
+    padding: 24px 32px 20px !important;
+  }
+  .photo-wrap {
+    width: 90px !important;
+    height: 90px !important;
+  }
+  .hname {
+    font-size: 28px !important;
+  }
+  .sidebar {
+    padding: 20px 16px !important;
+  }
+  .main {
+    padding: 20px 24px 20px 20px !important;
+  }
+  .section {
+    margin-bottom: 16px !important;
+  }
+  .sec-head {
+    margin-bottom: 8px !important;
+    padding-bottom: 4px !important;
+  }
+  .edu-entry, .exp-entry {
+    margin-bottom: 8px !important;
+  }
+  .proj-grid {
+    gap: 8px !important;
+  }
+  .proj-card {
+    padding: 8px 10px !important;
   }
 }
 </style>
@@ -556,36 +592,6 @@ body{
         </div>
       </div>
 
-      <!-- Projects -->
-      <div class="section">
-        <div class="sec-head">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-          Projects
-        </div>
-        <div class="proj-grid">
-          <div class="proj-card">
-            <div class="proj-name">QuantumMed AI</div>
-            <div class="proj-desc">AI-powered healthcare system for intelligent diagnosis and patient support, integrated with quantum computing concepts.</div>
-            <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Quantum</span><span class="proj-tag">AI/ML</span></div>
-          </div>
-          <div class="proj-card">
-            <div class="proj-name">Quantum Secure Drone Communication System</div>
-            <div class="proj-desc">Secure drone communication system with quantum-resilient encryption and intrusion detection mechanisms.</div>
-            <div class="proj-tags"><span class="proj-tag">Security</span><span class="proj-tag">PQC</span><span class="proj-tag">IoT</span></div>
-          </div>
-          <div class="proj-card">
-            <div class="proj-name">Advanced Audio Steganography System</div>
-            <div class="proj-desc">Python + Tkinter desktop app for LSB-based encrypted message hiding inside WAV audio files. Dark-themed GUI.</div>
-            <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Tkinter</span><span class="proj-tag">Steganography</span></div>
-          </div>
-          <div class="proj-card">
-            <div class="proj-name">PQC Trinity Gateway</div>
-            <div class="proj-desc">Post-Quantum Cryptography secure communication gateway with quantum-resistant encryption architecture.</div>
-            <div class="proj-tags"><span class="proj-tag">PQC</span><span class="proj-tag">Encryption</span><span class="proj-tag">Security</span></div>
-          </div>
-        </div>
-      </div>
-
     </div>
   </div>
 </div>
@@ -636,6 +642,36 @@ body{
       </div>
       <div class="obj-text">
         To become a highly skilled cybersecurity professional specializing in <strong>Purple Team operations</strong> while contributing to cutting-edge research in cybersecurity, quantum computing, and artificial intelligence. I aspire to build secure technologies that solve real-world security challenges and make meaningful contributions to the technology and defense sectors.
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="p2-sec">
+      <div class="sec-head">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+        Projects
+      </div>
+      <div class="proj-grid">
+        <div class="proj-card">
+          <div class="proj-name">QuantumMed AI</div>
+          <div class="proj-desc">AI-powered healthcare system for intelligent diagnosis and patient support, integrated with quantum computing concepts.</div>
+          <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Quantum</span><span class="proj-tag">AI/ML</span></div>
+        </div>
+        <div class="proj-card">
+          <div class="proj-name">Quantum Secure Drone Communication System</div>
+          <div class="proj-desc">Secure drone communication system with quantum-resilient encryption and intrusion detection mechanisms.</div>
+          <div class="proj-tags"><span class="proj-tag">Security</span><span class="proj-tag">PQC</span><span class="proj-tag">IoT</span></div>
+        </div>
+        <div class="proj-card">
+          <div class="proj-name">Advanced Audio Steganography System</div>
+          <div class="proj-desc">Python + Tkinter desktop app for LSB-based encrypted message hiding inside WAV audio files. Dark-themed GUI.</div>
+          <div class="proj-tags"><span class="proj-tag">Python</span><span class="proj-tag">Tkinter</span><span class="proj-tag">Steganography</span></div>
+        </div>
+        <div class="proj-card">
+          <div class="proj-name">PQC Trinity Gateway</div>
+          <div class="proj-desc">Post-Quantum Cryptography secure communication gateway with quantum-resistant encryption architecture.</div>
+          <div class="proj-tags"><span class="proj-tag">PQC</span><span class="proj-tag">Encryption</span><span class="proj-tag">Security</span></div>
+        </div>
       </div>
     </div>
 
