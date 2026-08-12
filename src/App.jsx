@@ -475,8 +475,11 @@ export default function Portfolio() {
               <a href="#Projects" className="px-6 sm:px-8 py-2.5 sm:py-3 bg-gradient-to-r from-indigo-500 to-violet-600 hover:from-indigo-400 hover:to-violet-500 text-white rounded-full font-bold text-sm sm:text-base shadow-[0_0_25px_-5px_rgba(99,102,241,0.5)] hover:shadow-[0_0_40px_-5px_rgba(99,102,241,0.7)] transition-all duration-300 hover:-translate-y-1 text-center">
                 View Projects
               </a>
-              <a href="/resume.html" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-2.5 sm:py-3 bg-white/5 border border-white/20 hover:border-pink-400 text-white rounded-full font-bold text-sm sm:text-base hover:bg-pink-500/10 hover:shadow-[0_0_20px_-5px_rgba(236,72,153,0.4)] transition-all duration-300 hover:-translate-y-1">
-                <ExternalLink size={18} /> Resume
+              <a href="/resume.html" target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-2.5 sm:py-3 bg-white/5 border border-white/20 hover:border-indigo-400 text-white rounded-full font-bold text-sm sm:text-base hover:bg-indigo-500/10 hover:shadow-[0_0_20px_-5px_rgba(99,102,241,0.4)] transition-all duration-300 hover:-translate-y-1">
+                <ExternalLink size={18} /> View Resume
+              </a>
+              <a href="/resume.pdf" download="Anant_Tripathi_Resume.pdf" className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-2.5 sm:py-3 bg-white/5 border border-white/20 hover:border-pink-400 text-white rounded-full font-bold text-sm sm:text-base hover:bg-pink-500/10 hover:shadow-[0_0_20px_-5px_rgba(236,72,153,0.4)] transition-all duration-300 hover:-translate-y-1">
+                <Download size={18} /> Download PDF
               </a>
             </motion.div>
 
