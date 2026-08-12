@@ -308,6 +308,14 @@ const groupedSkills = {
     { name: "Quantum Algorithms", icon: <Cpu size={20} /> },
     { name: "Post-Quantum Cryptography", icon: <Shield size={20} /> },
   ],
+  "Tools & Environments": [
+    { name: "Nmap & Zenmap (Recon)", icon: <Shield size={20} /> },
+    { name: "Burp Suite (Web Sec)", icon: <Shield size={20} /> },
+    { name: "Kali Linux (Security OS)", icon: <Cpu size={20} /> },
+    { name: "Wireshark & Packet Builders", icon: <Shield size={20} /> },
+    { name: "Postman (API Security)", icon: <Code2 size={20} /> },
+    { name: "DVWA & PortSwigger Labs", icon: <Shield size={20} /> },
+  ],
 };
 
 const projects = [
@@ -723,7 +731,7 @@ export default function Portfolio() {
       <section id="Skills" className="py-16 sm:py-20 md:py-28 px-4 sm:px-6 relative z-10 bg-transparent">
         <div className="max-w-6xl mx-auto">
           <SectionHeader gradient="from-violet-400 to-pink-400">Technical Arsenal</SectionHeader>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {Object.entries(groupedSkills).map(([category, items], catIdx) => (
               <motion.div
                 key={category}
