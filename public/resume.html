@@ -625,11 +625,75 @@ body {
     margin: 0 !important;
     width: 210mm !important;
     height: 297mm !important;
-    padding: 12mm 15mm !important;
+    padding: 10mm 12mm !important;
     page-break-after: avoid !important;
     break-after: avoid !important;
     background: #FFFFFF !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
   }
+  
+  /* Compact overrides for print to fit on exactly 1 page */
+  .ats-name {
+    font-size: 20px !important;
+    margin-bottom: 2px !important;
+  }
+  .ats-subtitle {
+    font-size: 11px !important;
+    margin-bottom: 4px !important;
+  }
+  .ats-contact {
+    font-size: 9.5px !important;
+    margin-bottom: 10px !important;
+  }
+  .ats-section {
+    margin-bottom: 10px !important;
+  }
+  .ats-section-title {
+    font-size: 11px !important;
+    margin-bottom: 5px !important;
+    padding-bottom: 2px !important;
+  }
+  .ats-summary {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+  }
+  .ats-skills-line {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+    margin-bottom: 2px !important;
+  }
+  .ats-entry {
+    margin-bottom: 5px !important;
+  }
+  .ats-entry-header {
+    font-size: 10.5px !important;
+  }
+  .ats-entry-subheader {
+    font-size: 10px !important;
+    margin-top: 0px !important;
+  }
+  .ats-list {
+    padding-left: 14px !important;
+    margin-top: 2px !important;
+  }
+  .ats-list li {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+    margin-bottom: 1px !important;
+  }
+  .ats-project-entry {
+    margin-bottom: 4px !important;
+  }
+  .ats-project-header {
+    font-size: 10.5px !important;
+  }
+  .ats-project-desc {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+    margin-top: 1px !important;
+  }
+
   #ats-version .page {
     page-break-after: avoid !important;
     break-after: avoid !important;
@@ -963,7 +1027,6 @@ body {
       </div>
       <div class="interest-wrap">
         <span class="interest-chip">Cybersecurity</span>
-        <span class="interest-chip">Purple Team Operations</span>
         <span class="interest-chip">Ethical Hacking</span>
         <span class="interest-chip">Post-Quantum Cryptography</span>
         <span class="interest-chip">Quantum Computing</span>

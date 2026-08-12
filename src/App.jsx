@@ -545,7 +545,7 @@ export default function Portfolio() {
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {[
-                    "Cybersecurity", "Purple Team Operations", "Ethical Hacking",
+                    "Cybersecurity", "Ethical Hacking",
                     "Post-Quantum Cryptography", "Quantum Computing", "Artificial Intelligence",
                     "Network Security"
                   ].map((interest) => (
