@@ -707,10 +707,10 @@ body {
 <div class="utility-bar">
   <button id="btn-designed" class="toggle-btn active" onclick="switchVersion('designed')">Designed Resume</button>
   <button id="btn-ats" class="toggle-btn" onclick="switchVersion('ats')">ATS Friendly Resume</button>
-  <button id="btn-print" class="print-btn" onclick="printResume()">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-    Print / Save PDF
-  </button>
+  <a id="btn-download" class="print-btn" href="/resume.pdf" download="Anant_Tripathi_Designed_Resume.pdf">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+    Download PDF
+  </a>
 </div>
 
 <!-- Designed Version Container -->
@@ -1215,6 +1215,7 @@ body {
     var btnAts = document.getElementById('btn-ats');
     var designedVersion = document.getElementById('designed-version');
     var atsVersion = document.getElementById('ats-version');
+    var btnDownload = document.getElementById('btn-download');
 
     if (type === 'designed') {
       designedVersion.classList.remove('hidden');
@@ -1222,17 +1223,21 @@ body {
       btnDesigned.classList.add('active');
       btnAts.classList.remove('active');
       document.body.style.paddingTop = '100px';
+      if (btnDownload) {
+        btnDownload.setAttribute('href', '/resume.pdf');
+        btnDownload.setAttribute('download', 'Anant_Tripathi_Designed_Resume.pdf');
+      }
     } else {
       designedVersion.classList.add('hidden');
       atsVersion.classList.remove('hidden');
       btnDesigned.classList.remove('active');
       btnAts.classList.add('active');
       document.body.style.paddingTop = '100px';
+      if (btnDownload) {
+        btnDownload.setAttribute('href', '/resume_ats.pdf');
+        btnDownload.setAttribute('download', 'Anant_Tripathi_ATS_Resume.pdf');
+      }
     }
-  }
-
-  function printResume() {
-    window.print();
   }
 </script>
 
