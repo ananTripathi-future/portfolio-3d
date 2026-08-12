@@ -340,9 +340,27 @@ body{
 .decl-sig{font-family:'DM Serif Display',serif;font-size:18px;color:var(--navy)}
 
 /* Print */
-@media print{
-  body{background:#fff;padding:0}
-  .page{box-shadow:none;margin:0}
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    box-shadow: none;
+    margin: 0;
+    page-break-after: always;
+    break-after: page;
+  }
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  .section, .p2-sec, .proj-card, .exp-entry, .edu-entry, .achieve-item, .soft-card, .soft-grid {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
 }
 </style>
 </head>
