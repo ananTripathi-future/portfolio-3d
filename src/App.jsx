@@ -609,9 +609,11 @@ export default function Portfolio() {
                 <h4 className="text-xl sm:text-2xl font-bold text-white mt-4">Cybersecurity Intern</h4>
                 <p className="text-indigo-400 font-medium text-base mt-1">Supraja Technologies</p>
                 <ul className="text-gray-300 mt-4 space-y-2 text-sm leading-relaxed list-disc list-inside">
-                  <li>Completed practical training in cybersecurity concepts and security best practices.</li>
-                  <li>Gained exposure to networking, vulnerability assessment, and information security fundamentals.</li>
-                  <li>Worked on cybersecurity-related tasks and learned industry-standard security methodologies.</li>
+                  <li>Performed network reconnaissance and service enumeration using Nmap.</li>
+                  <li>Conducted web application security testing using Burp Suite and vulnerability-testing environments.</li>
+                  <li>Analyzed HTTP requests, parameters, headers, cookies and authentication mechanisms.</li>
+                  <li>Practiced vulnerability assessment against intentionally vulnerable applications.</li>
+                  <li>Documented security findings and analyzed potential attack vectors and mitigations.</li>
                 </ul>
               </motion.div>
             </div>
