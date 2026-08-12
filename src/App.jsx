@@ -526,15 +526,7 @@ export default function Portfolio() {
                 </p>
               </div>
 
-              <div className="bg-[#1e293b]/50 backdrop-blur-md border border-white/10 rounded-2xl sm:rounded-3xl p-6 sm:p-8 relative overflow-hidden group hover:border-violet-500/30 transition-colors">
-                <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-violet-500 to-pink-500 opacity-60" />
-                <h3 className="text-xl font-bold text-white mb-4 flex items-center gap-2">
-                  <span className="h-1.5 w-1.5 rounded-full bg-violet-400" /> Career Objective
-                </h3>
-                <p className="text-sm sm:text-base text-gray-300 leading-relaxed">
-                  To become a highly skilled cybersecurity professional specializing in <span className="text-indigo-400 font-semibold">Purple Team operations</span> while contributing to cutting-edge research in cybersecurity, quantum computing, and artificial intelligence. I aspire to build secure technologies that solve real-world security challenges and make meaningful contributions to the technology and defense sectors.
-                </p>
-              </div>
+
             </motion.div>
 
             {/* Right side: Areas of Interest & Soft Skills */}
