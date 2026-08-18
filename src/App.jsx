@@ -311,7 +311,7 @@ const groupedSkills = {
   "Tools & Environments": [
     { name: "Nmap & Zenmap (Recon)", icon: <Shield size={20} /> },
     { name: "Burp Suite (Web Sec)", icon: <Shield size={20} /> },
-    { name: "Splunk (SIEM & SOC)", icon: <Shield size={20} /> },
+    { name: "Splunk - SIEM & SOC (Basic)", icon: <Shield size={20} /> },
     { name: "Kali Linux (Security OS)", icon: <Cpu size={20} /> },
     { name: "Wireshark & Packet Builders", icon: <Shield size={20} /> },
     { name: "Postman (API Security)", icon: <Code2 size={20} /> },
