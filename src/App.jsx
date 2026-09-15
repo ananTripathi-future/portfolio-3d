@@ -292,34 +292,51 @@ const LINKEDIN = "https://linkedin.com/in/anant-tripathi-782679337";
 const navItems = ["Home", "About", "Journey", "Skills", "Projects", "Contact"];
 
 const groupedSkills = {
-  "Programming & Data": [
+  "Programming & Dev": [
     { name: "Python", icon: <Code2 size={20} /> },
     { name: "C++", icon: <Code2 size={20} /> },
     { name: "SQL", icon: <Database size={20} /> },
+    { name: "PyTorch & FastAPI", icon: <Code2 size={20} /> },
+    { name: "Docker & Linux", icon: <Cpu size={20} /> },
   ],
-  "Cybersecurity": [
-    { name: "Networking Fundamentals", icon: <Shield size={20} /> },
-    { name: "Linux", icon: <Cpu size={20} /> },
-    { name: "Web Application Security", icon: <Shield size={20} /> },
+  "Cybersecurity & VAPT": [
+    { name: "VAPT & Pentesting", icon: <Shield size={20} /> },
+    { name: "Web & API Security", icon: <Shield size={20} /> },
+    { name: "Network Recon & Enumeration", icon: <Shield size={20} /> },
     { name: "Vulnerability Assessment", icon: <Shield size={20} /> },
-    { name: "Network Security", icon: <Shield size={20} /> },
+    { name: "Linux OS Security", icon: <Cpu size={20} /> },
   ],
-  "Quantum Computing": [
-    { name: "Quantum Algorithms", icon: <Cpu size={20} /> },
+  "Quantum & Cryptography": [
+    { name: "Quantum Algorithms & Qiskit", icon: <Cpu size={20} /> },
     { name: "Post-Quantum Cryptography", icon: <Shield size={20} /> },
+    { name: "ML-KEM / Kyber & ML-DSA", icon: <Shield size={20} /> },
+    { name: "QRNG / TRNG & NIST SP 800-22", icon: <Shield size={20} /> },
   ],
-  "Tools & Environments": [
-    { name: "Nmap & Zenmap (Recon)", icon: <Shield size={20} /> },
-    { name: "Burp Suite (Web Sec)", icon: <Shield size={20} /> },
-    { name: "Splunk - SIEM & SOC (Basic)", icon: <Shield size={20} /> },
-    { name: "Kali Linux (Security OS)", icon: <Cpu size={20} /> },
-    { name: "Wireshark & Packet Builders", icon: <Shield size={20} /> },
-    { name: "Postman (API Security)", icon: <Code2 size={20} /> },
+  "Tools & Platforms": [
+    { name: "Nmap, Zenmap & Wireshark", icon: <Shield size={20} /> },
+    { name: "Burp Suite & Postman", icon: <Shield size={20} /> },
+    { name: "Maltego, Metasploit & SQLMap", icon: <Shield size={20} /> },
+    { name: "Kali Linux & Hping3", icon: <Cpu size={20} /> },
+    { name: "Splunk (SIEM & SOC)", icon: <Shield size={20} /> },
     { name: "DVWA & PortSwigger Labs", icon: <Shield size={20} /> },
   ],
 };
 
 const projects = [
+  {
+    title: "NEXUS — Agentic AI Pentesting Platform",
+    problem: "Manual security assessments are time-intensive, while static scanners lack context and intelligent decision-making during penetration testing.",
+    contribution: "Designed an agentic AI security platform for automated recon, scanning/enumeration, vulnerability analysis, human-in-the-loop approval, and report generation.",
+    tech: ["Agentic AI", "Python", "Pentesting", "Security Automation"],
+    github: GITHUB,
+  },
+  {
+    title: "NIST SP 800-22 Randomness Test Lab",
+    problem: "Cryptographic security relies heavily on true randomness, requiring rigorous statistical evaluation of PRNG, TRNG, and QRNG data sources.",
+    contribution: "Developed a randomness-testing workflow applying NIST SP 800-22 statistical test suites to evaluate pseudo-random, true-random, and quantum-random data.",
+    tech: ["Python", "QRNG", "TRNG", "PRNG", "NIST SP 800-22"],
+    github: GITHUB,
+  },
   {
     title: "Advanced Audio Steganography",
     problem: "Traditional covert communication channels are easily detectable by modern steganalysis tools, and lack encryption integrity.",
@@ -523,7 +540,7 @@ export default function Portfolio() {
                   <span className="h-1.5 w-1.5 rounded-full bg-indigo-400" /> Professional Summary
                 </h3>
                 <p className="text-sm sm:text-base text-gray-300 leading-relaxed">
-                  I am a motivated <span className="text-indigo-400 font-semibold">Computer Science Engineering student</span> at SRM Institute of Science and Technology with a strong interest in <span className="text-violet-400 font-semibold">Cybersecurity</span>, <span className="text-pink-400 font-semibold">Quantum Computing</span>, Artificial Intelligence, and Secure Systems. I'm passionate about offensive and defensive security, post-quantum cryptography, and building innovative security solutions. I am actively seeking internship and research opportunities to contribute while continuously expanding my technical expertise.
+                  Computer Science Engineering student at SRM Institute of Science and Technology with hands-on experience in <span className="text-indigo-400 font-semibold">Cybersecurity</span>, <span className="text-pink-400 font-semibold">Penetration Testing (VAPT)</span>, Vulnerability Assessment, <span className="text-violet-400 font-semibold">Post-Quantum Cryptography</span>, Quantum Computing, and AI-driven security. Experienced in network reconnaissance, service enumeration, web/API security testing, Kali Linux, and security research. Building agentic AI security systems that combine reconnaissance, analysis, human approval, attack/defense decision-making, and reporting.
                 </p>
               </div>
 
@@ -546,9 +563,9 @@ export default function Portfolio() {
                 </h3>
                 <div className="flex flex-wrap gap-2">
                   {[
-                    "Cybersecurity", "Ethical Hacking",
-                    "Post-Quantum Cryptography", "Quantum Computing", "Artificial Intelligence",
-                    "Network Security"
+                    "Cybersecurity", "Ethical Hacking", "Penetration Testing",
+                    "Agentic AI Security", "Post-Quantum Cryptography", "Quantum Computing",
+                    "Quantum Cryptography", "AI Security", "Secure Systems", "Network Security"
                   ].map((interest) => (
                     <span
                       key={interest}
