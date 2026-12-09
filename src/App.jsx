@@ -301,9 +301,9 @@ const groupedSkills = {
   ],
   "Cybersecurity & VAPT": [
     { name: "VAPT & Pentesting", icon: <Shield size={20} /> },
-    { name: "Web & API Security", icon: <Shield size={20} /> },
-    { name: "Network Recon & Enumeration", icon: <Shield size={20} /> },
-    { name: "Vulnerability Assessment", icon: <Shield size={20} /> },
+    { name: "Application, Web & API Security", icon: <Shield size={20} /> },
+    { name: "Computer Networking & Recon", icon: <Shield size={20} /> },
+    { name: "Digital Forensics & VA", icon: <Shield size={20} /> },
     { name: "Linux OS Security", icon: <Cpu size={20} /> },
   ],
   "Quantum & Cryptography": [
@@ -690,6 +690,9 @@ export default function Portfolio() {
                           <li>Supported a client in a cyber security breach</li>
                           <li>Answered questions to identify suspicious user activity</li>
                         </ul>
+                        <p className="text-indigo-300 text-xs mt-1.5 font-medium">
+                          Skills Learned: Application Security, Computer Networking, Digital Forensics
+                        </p>
                       </div>
                     </div>
                     <div className="flex items-start gap-3">
