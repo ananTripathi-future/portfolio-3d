@@ -366,30 +366,87 @@ body{
 
   /* Compact spacing overrides to fit Page 1 and Page 2 on 2 pages */
   .header {
-    padding: 24px 32px 20px !important;
+    padding: 18px 28px 15px !important;
+    gap: 24px !important;
   }
   .photo-wrap {
-    width: 90px !important;
-    height: 90px !important;
+    width: 82px !important;
+    height: 82px !important;
   }
   .hname {
-    font-size: 28px !important;
+    font-size: 27px !important;
+  }
+  .htitle {
+    font-size: 12.5px !important;
+    margin-top: 3px !important;
+  }
+  .hcontact {
+    margin-top: 10px !important;
+    gap: 4px 14px !important;
   }
   .sidebar {
-    padding: 20px 16px !important;
+    padding: 14px 15px !important;
   }
   .main {
-    padding: 20px 24px 20px 20px !important;
+    padding: 14px 22px 14px 18px !important;
   }
   .section {
-    margin-bottom: 16px !important;
+    margin-bottom: 10px !important;
   }
   .sec-head {
-    margin-bottom: 8px !important;
-    padding-bottom: 4px !important;
+    margin-bottom: 6px !important;
+    padding-bottom: 3px !important;
+  }
+  .skill-cat {
+    margin-top: 6px !important;
+    margin-bottom: 3px !important;
+    font-size: 10px !important;
+  }
+  .skill-pill {
+    font-size: 10px !important;
+    padding: 2px 6px !important;
+    margin: 1.5px 2px 1.5px 0 !important;
+  }
+  .cert-item {
+    font-size: 10.5px !important;
+    padding: 3.5px 0 !important;
+    line-height: 1.3 !important;
+  }
+  .obj-text {
+    font-size: 11px !important;
+    line-height: 1.48 !important;
+    padding: 7px 10px !important;
   }
   .edu-entry, .exp-entry {
-    margin-bottom: 8px !important;
+    margin-bottom: 6px !important;
+  }
+  .edu-title {
+    font-size: 12px !important;
+  }
+  .edu-sub {
+    font-size: 11px !important;
+  }
+  .blist li {
+    font-size: 11px !important;
+    line-height: 1.38 !important;
+    padding: 2px 0 2px 12px !important;
+  }
+  .blist li::before {
+    top: 3px !important;
+  }
+  .tools-grid {
+    gap: 6px 10px !important;
+    margin-top: 4px !important;
+  }
+  .tool-card {
+    padding: 6px 9px !important;
+  }
+  .tool-card strong {
+    font-size: 11px !important;
+  }
+  .tool-card p {
+    font-size: 10px !important;
+    line-height: 1.35 !important;
   }
   .proj-grid {
     gap: 8px !important;
@@ -725,7 +782,7 @@ body {
     </div>
     <div class="hinfo">
       <div class="hname">Anant Tripathi</div>
-      <div class="htitle">Computer Science Engineering Student &nbsp;·&nbsp; Cybersecurity &amp; Quantum Computing Enthusiast</div>
+      <div class="htitle">Computer Science Engineering &nbsp;·&nbsp; Cybersecurity &amp; Quantum Computing</div>
       <div class="hcontact">
         <span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
@@ -739,9 +796,9 @@ body {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
           github.com/ananTripathi-future
         </a>
-        <a href="https://linkedin.com/in/anant-tripathi-782679337/" target="_blank">
+        <a href="https://www.linkedin.com/in/ananttripathicse/" target="_blank">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          linkedin.com/in/anant-tripathi-782679337
+          linkedin.com/in/ananttripathicse
         </a>
         <span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
@@ -777,7 +834,12 @@ body {
 
         <div class="skill-cat">Quantum Computing</div>
         <span class="skill-pill">Quantum Algorithms</span>
-        <span class="skill-pill">Post-Quantum Cryptography</span>
+        <span class="skill-pill">Post-Quantum Cryptography (PQC)</span>
+        <span class="skill-pill">Quantum Cryptography</span>
+        <span class="skill-pill">Quantum Randomness</span>
+
+        <div class="skill-cat">AI &amp; ML</div>
+        <span class="skill-pill">AI / ML (PyTorch, TensorFlow, scikit-learn)</span>
       </div>
 
       <!-- Certifications -->
@@ -785,6 +847,15 @@ body {
         <div class="sec-head">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
           Certifications
+        </div>
+        <div class="cert-item">
+          <strong>Deloitte Australia Cyber Job Simulation</strong> <span class="badge badge-green">Forage</span>
+          <div class="cert-org">December 9, 2026</div>
+          <ul style="margin:3px 0 0 13px;font-size:10px;color:var(--muted);line-height:1.35">
+            <li>Completed a job simulation involving reading web activity logs</li>
+            <li>Supported a client in a cyber security breach</li>
+            <li>Answered questions to identify suspicious user activity</li>
+          </ul>
         </div>
         <div class="cert-item">
           NPTEL – Object Oriented Programming and Design
@@ -879,22 +950,22 @@ body {
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
           Cybersecurity Tools, Platforms &amp; Testing
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:6px">
-          <div style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
+        <div class="tools-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:6px">
+          <div class="tool-card" style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
             <strong style="color:var(--navy);font-size:12px">Recon &amp; Security Tools</strong>
             <p style="font-size:11px;color:var(--muted);margin-top:2px">Nmap, Zenmap, Burp Suite, Wireshark, Maltego, Metasploit, SQLMap, Angry IP Scanner, nslookup, ping, Hping3, Postman, Colasoft Packet Builder</p>
           </div>
-          <div style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
+          <div class="tool-card" style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
             <strong style="color:var(--navy);font-size:12px">Web Vulnerability Testing</strong>
             <p style="font-size:11px;color:var(--muted);margin-top:2px">SQLi, Stored/Reflected/DOM XSS, LFI/RFI, File Upload, HTML Injection, Broken Link Hijacking, URL Redirection, OTP Bypass, Missing Rate Limiting</p>
           </div>
-          <div style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
+          <div class="tool-card" style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
             <strong style="color:var(--navy);font-size:12px">Linux, SIEM &amp; Environments</strong>
             <p style="font-size:11px;color:var(--muted);margin-top:2px">Kali Linux, DVWA, PortSwigger Web Security Academy, Splunk (Basic), Docker</p>
           </div>
-          <div style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
+          <div class="tool-card" style="background:var(--bg);border:1px solid #E2E8F0;border-radius:6px;padding:9px 11px">
             <strong style="color:var(--navy);font-size:12px">Quantum &amp; AI Security Stack</strong>
-            <p style="font-size:11px;color:var(--muted);margin-top:2px">Qiskit, PQC (ML-KEM/Kyber, ML-DSA/Dilithium), QRNG/PRNG/TRNG, NIST SP 800-22, PyTorch, FastAPI, React.js</p>
+            <p style="font-size:11px;color:var(--muted);margin-top:2px">Qiskit, PQC (ML-KEM/Kyber, ML-DSA/Dilithium), QRNG/PRNG/TRNG, NIST SP 800-22, PyTorch, TensorFlow, scikit-learn, FastAPI, React.js</p>
           </div>
         </div>
       </div>
@@ -1061,12 +1132,12 @@ body {
     <!-- HEADER -->
     <div class="ats-header">
       <h1 class="ats-name">Anant Tripathi</h1>
-      <div class="ats-subtitle">Computer Science Engineering Student &middot; Cybersecurity &amp; Quantum Computing Enthusiast</div>
+      <div class="ats-subtitle">Computer Science Engineering &middot; Cybersecurity &amp; Quantum Computing</div>
       <div class="ats-contact">
         Chennai, Tamil Nadu &nbsp;|&nbsp; 
         Phone: +91 6383528758 &nbsp;|&nbsp; 
         Email: <a href="mailto:omanant.tripathi@gmail.com">omanant.tripathi@gmail.com</a> &nbsp;|&nbsp; 
-        LinkedIn: <a href="https://linkedin.com/in/anant-tripathi-782679337/" target="_blank">linkedin.com/in/anant-tripathi-782679337</a> &nbsp;|&nbsp; 
+        LinkedIn: <a href="https://www.linkedin.com/in/ananttripathicse/" target="_blank">linkedin.com/in/ananttripathicse</a> &nbsp;|&nbsp; 
         GitHub: <a href="https://github.com/ananTripathi-future" target="_blank">github.com/ananTripathi-future</a>
       </div>
     </div>
@@ -1083,7 +1154,7 @@ body {
     <div class="ats-section">
       <div class="ats-section-title">Technical Skills</div>
       <div class="ats-skills-line">
-        <strong>Programming &amp; Development:</strong> Python, C++, SQL, PyTorch, FastAPI, React.js, REST APIs, Git/GitHub, Linux, Docker, Secure Application Architecture
+        <strong>Programming &amp; Development:</strong> Python, C++, SQL, AI/ML (PyTorch, TensorFlow, scikit-learn), FastAPI, React.js, REST APIs, Git/GitHub, Linux, Docker, Secure Application Architecture
       </div>
       <div class="ats-skills-line">
         <strong>Cybersecurity &amp; VAPT:</strong> Vulnerability Assessment &amp; Penetration Testing (VAPT), Web Application Security, API Security, Network Security, Reconnaissance &amp; Service Enumeration, Authentication &amp; Session Testing, Linux Security
@@ -1095,7 +1166,7 @@ body {
         <strong>Web Vulnerability Testing:</strong> SQL Injection (SQLi), Stored/Reflected/DOM XSS, LFI/RFI, File Upload Vulnerabilities, HTML Injection, Broken Link Hijacking, URL Redirection, OTP Bypass, Missing Rate Limiting
       </div>
       <div class="ats-skills-line">
-        <strong>Quantum Computing &amp; Cryptography:</strong> Quantum Algorithms, Qiskit, Post-Quantum Cryptography (PQC), Quantum-Resilient Encryption, ML-KEM/Kyber, ML-DSA/Dilithium, Quantum Cryptography, QRNG, PRNG, TRNG, NIST SP 800-22 Randomness Testing
+        <strong>Quantum Computing &amp; Cryptography:</strong> Quantum Algorithms, Qiskit, Post-Quantum Cryptography (PQC), Quantum-Resilient Encryption, ML-KEM/Kyber, ML-DSA/Dilithium, Quantum Cryptography, Quantum Randomness (QRNG, PRNG, TRNG), NIST SP 800-22 Randomness Testing
       </div>
     </div>
 
@@ -1225,7 +1296,7 @@ body {
     <div class="ats-section">
       <div class="ats-section-title">Certifications &amp; Achievements</div>
       <div class="ats-skills-line">
-        <strong>Certifications:</strong> NPTEL &ndash; Object Oriented Programming and Design (OOPD) &bull; NPTEL &ndash; Advanced Programming Practice (Elite status)
+        <strong>Certifications:</strong> Deloitte Australia Cyber Job Simulation on Forage (Dec 9, 2026) &mdash; Completed a job simulation involving reading web activity logs, supported a client in a cyber security breach, and answered questions to identify suspicious user activity &bull; NPTEL &ndash; Object Oriented Programming and Design (OOPD) &bull; NPTEL &ndash; Advanced Programming Practice (Elite status)
       </div>
       <div class="ats-skills-line">
         <strong>Achievements &amp; Hackathons:</strong> 1st Place at IoRT Hackathon (IIT Varanasi) &bull; 1st Place at Cybersecurity Hackathon (Security Challenge) &bull; 1st Place at Reuse &amp; Recraft Model Competition

@@ -287,7 +287,7 @@ const GITHUB = "https://github.com/ananTripathi-future";
 const EMAIL = "omanant.tripathi@gmail.com";
 const PHONE = "+91 6383528758";
 const LOCATION = "Chennai, Tamil Nadu, India";
-const LINKEDIN = "https://linkedin.com/in/anant-tripathi-782679337";
+const LINKEDIN = "https://www.linkedin.com/in/ananttripathicse/";
 
 const navItems = ["Home", "About", "Journey", "Skills", "Projects", "Contact"];
 
@@ -296,8 +296,8 @@ const groupedSkills = {
     { name: "Python", icon: <Code2 size={20} /> },
     { name: "C++", icon: <Code2 size={20} /> },
     { name: "SQL", icon: <Database size={20} /> },
-    { name: "PyTorch & FastAPI", icon: <Code2 size={20} /> },
-    { name: "Docker & Linux", icon: <Cpu size={20} /> },
+    { name: "AI / ML (PyTorch, TensorFlow, scikit-learn)", icon: <Code2 size={20} /> },
+    { name: "FastAPI, Docker & Linux", icon: <Cpu size={20} /> },
   ],
   "Cybersecurity & VAPT": [
     { name: "VAPT & Pentesting", icon: <Shield size={20} /> },
@@ -308,9 +308,9 @@ const groupedSkills = {
   ],
   "Quantum & Cryptography": [
     { name: "Quantum Algorithms & Qiskit", icon: <Cpu size={20} /> },
-    { name: "Post-Quantum Cryptography", icon: <Shield size={20} /> },
-    { name: "ML-KEM / Kyber & ML-DSA", icon: <Shield size={20} /> },
-    { name: "QRNG / TRNG & NIST SP 800-22", icon: <Shield size={20} /> },
+    { name: "Post-Quantum Cryptography (PQC)", icon: <Shield size={20} /> },
+    { name: "Quantum Cryptography", icon: <Shield size={20} /> },
+    { name: "Quantum Randomness (QRNG/NIST)", icon: <Shield size={20} /> },
   ],
   "Tools & Platforms": [
     { name: "Nmap, Zenmap & Wireshark", icon: <Shield size={20} /> },
@@ -680,6 +680,18 @@ export default function Portfolio() {
                 >
                   <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-pink-500 to-indigo-500 opacity-50 group-hover:opacity-100 transition-opacity" />
                   <div className="space-y-4">
+                    <div className="flex items-start gap-3">
+                      <Award className="text-pink-400 mt-1 shrink-0" size={18} />
+                      <div>
+                        <h4 className="text-sm sm:text-base font-bold text-white">Deloitte Australia Cyber Job Simulation <span className="text-indigo-400 font-semibold">(Forage)</span></h4>
+                        <p className="text-gray-400 text-xs mt-0.5">December 9, 2026</p>
+                        <ul className="text-gray-300 text-xs mt-2 space-y-1 list-disc list-inside">
+                          <li>Completed a job simulation involving reading web activity logs</li>
+                          <li>Supported a client in a cyber security breach</li>
+                          <li>Answered questions to identify suspicious user activity</li>
+                        </ul>
+                      </div>
+                    </div>
                     <div className="flex items-start gap-3">
                       <Award className="text-pink-400 mt-1 shrink-0" size={18} />
                       <div>

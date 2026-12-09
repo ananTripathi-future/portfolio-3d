@@ -85,6 +85,6 @@ To run this project locally, execute the following commands in your terminal:
 
 If you would like to collaborate or chat about research opportunities:
 
-- **LinkedIn:** [linkedin.com/in/anant-tripathi-782679337](https://linkedin.com/in/anant-tripathi-782679337)
+- **LinkedIn:** [linkedin.com/in/ananttripathicse](https://www.linkedin.com/in/ananttripathicse/)
 - **GitHub:** [github.com/ananTripathi-future](https://github.com/ananTripathi-future)
 - **Email:** [omanant.tripathi@gmail.com](mailto:omanant.tripathi@gmail.com)
